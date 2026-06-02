@@ -1,0 +1,28 @@
+{
+  "platformName": "UAN Learn",
+  "tagline": "Sistemas dinámicos y señales con simulaciones interactivas",
+  "courses": [
+    {
+      "id": "close-dynamic-systems",
+      "title": "Modelado y Análisis de Sistemas Dinámicos",
+      "subtitle": "Close, Frederick & Newell",
+      "author": "Close, Frederick & Newell (3.ª ed.)",
+      "accent": "cyan",
+      "icon": "activity",
+      "moduleCount": 15,
+      "labCount": 15,
+      "status": "available"
+    },
+    {
+      "id": "oppenheim-signals",
+      "title": "Señales y Sistemas",
+      "subtitle": "Oppenheim, Willsky & Nawab",
+      "author": "Oppenheim, Willsky & Nawab (2.ª ed.)",
+      "accent": "amber",
+      "icon": "radio",
+      "moduleCount": 11,
+      "labCount": 14,
+      "status": "available"
+    }
+  ]
+}

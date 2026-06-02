@@ -1,0 +1,345 @@
+{
+  "id": "close-dynamic-systems",
+  "title": "Modelado y Análisis de Sistemas Dinámicos",
+  "subtitle": "Basado en Close, Frederick & Newell — UAN Learn",
+  "author": "Close, Frederick & Newell (3.ª ed.)",
+  "blocks": [
+    {
+      "id": "block-1",
+      "title": "Fundamentos y modelado mecánico",
+      "description": "Introducción, clasificación de sistemas y sistemas mecánicos traslacionales.",
+      "moduleIds": ["ch01-introduction", "ch02-translational"]
+    },
+    {
+      "id": "block-2",
+      "title": "Formas estándar y simulación",
+      "description": "Variables de estado, diagramas de bloques y herramientas de simulación.",
+      "moduleIds": ["ch03-standard-forms", "ch04-block-simulation"]
+    },
+    {
+      "id": "block-3",
+      "title": "Rotacional y eléctrico",
+      "description": "Sistemas rotacionales, circuitos y analogías mecánico–eléctricas.",
+      "moduleIds": ["ch05-rotational", "ch06-electrical"]
+    },
+    {
+      "id": "block-4",
+      "title": "Transformadas y análisis en frecuencia",
+      "description": "Laplace, función de transferencia, Bode y plano s.",
+      "moduleIds": ["ch07-laplace", "ch08-transfer-analysis"]
+    },
+    {
+      "id": "block-5",
+      "title": "No lineal y dominios extendidos",
+      "description": "Linearización, electromecánico, térmico y fluido.",
+      "moduleIds": ["ch09-nonlinear", "ch10-electromechanical", "ch11-thermal", "ch12-fluid"]
+    },
+    {
+      "id": "block-6",
+      "title": "Control y realimentación",
+      "description": "Diagramas en lazo cerrado, lugar de raíces y control P.",
+      "moduleIds": ["ch13-feedback", "ch14-root-locus", "ch15-control-design"]
+    }
+  ],
+  "modules": [
+    {
+      "id": "ch01-introduction",
+      "chapter": 1,
+      "title": "Introducción",
+      "subtitle": "Capítulo 1",
+      "description": "Razonamiento del modelado, clasificación de variables y sistemas, herramientas computacionales.",
+      "accent": "cyan",
+      "lessons": [
+        {
+          "id": "ch01-l1",
+          "title": "Razonamiento y análisis",
+          "durationMin": 12,
+          "summary": "Modelar el sistema, resolver el modelo e interpretar resultados."
+        },
+        {
+          "id": "ch01-l2",
+          "title": "Clasificación de variables",
+          "durationMin": 10,
+          "summary": "Entradas, salidas, estados y parámetros en sistemas dinámicos."
+        },
+        {
+          "id": "ch01-l3",
+          "title": "Clasificación de sistemas",
+          "durationMin": 15,
+          "summary": "Linealidad, tiempo continuo, analogías entre dominios físicos."
+        }
+      ]
+    },
+    {
+      "id": "ch02-translational",
+      "chapter": 2,
+      "title": "Sistemas mecánicos traslacionales",
+      "subtitle": "Capítulo 2",
+      "description": "Leyes de elementos, diagramas de cuerpo libre y obtención del modelo masa–resorte–amortiguador.",
+      "accent": "violet",
+      "lessons": [
+        {
+          "id": "ch02-l1",
+          "title": "Variables y leyes de elementos",
+          "durationMin": 18,
+          "summary": "Masa, fricción y rigidez; convenciones de fuerza y desplazamiento."
+        },
+        {
+          "id": "ch02-l2",
+          "title": "Leyes de interconexión",
+          "durationMin": 14,
+          "summary": "D'Alembert, reacciones y desplazamientos relativos."
+        },
+        {
+          "id": "ch02-l3",
+          "title": "Lab: energía mecánica",
+          "durationMin": 18,
+          "summary": "Energía cinética y potencial en el MSD.",
+          "simulationId": "energy-msd"
+        },
+        {
+          "id": "ch02-l4",
+          "title": "Laboratorio: masa–resorte–amortiguador",
+          "durationMin": 25,
+          "summary": "Simula la respuesta temporal y explora m, c, k y condiciones iniciales.",
+          "simulationId": "mass-spring-damper"
+        }
+      ]
+    },
+    {
+      "id": "ch03-standard-forms",
+      "chapter": 3,
+      "title": "Formas estándar del modelo",
+      "subtitle": "Capítulo 3",
+      "description": "Ecuaciones de estado, entrada–salida y formulación matricial.",
+      "accent": "cyan",
+      "lessons": [
+        {
+          "id": "ch03-l1",
+          "title": "Variables de estado",
+          "durationMin": 16,
+          "summary": "Forma ẋ = Ax + Bu y salida y = Cx + Du."
+        },
+        {
+          "id": "ch03-l2",
+          "title": "Ecuaciones entrada–salida",
+          "durationMin": 14,
+          "summary": "Reducción a una ecuación diferencial de orden n."
+        },
+        {
+          "id": "ch03-l3",
+          "title": "Lab: respuesta 2.º orden",
+          "durationMin": 18,
+          "summary": "ζ, ωₙ y respuesta al escalón.",
+          "simulationId": "second-order"
+        }
+      ]
+    },
+    {
+      "id": "ch04-block-simulation",
+      "chapter": 4,
+      "title": "Diagramas de bloques y simulación",
+      "subtitle": "Capítulo 4",
+      "description": "Bloques elementales, álgebra de diagramas y simulación temporal.",
+      "accent": "violet",
+      "lessons": [
+        {
+          "id": "ch04-l1",
+          "title": "Bloques elementales",
+          "durationMin": 14,
+          "summary": "Sumador, ganancia e integrador."
+        },
+        {
+          "id": "ch04-l2",
+          "title": "Combinación de bloques",
+          "durationMin": 16,
+          "summary": "Serie, paralelo y realimentación.",
+          "simulationId": "block-diagram"
+        },
+        {
+          "id": "ch04-l3",
+          "title": "Simulación y entradas",
+          "durationMin": 12,
+          "summary": "Escalón, rampa y lectura en scope."
+        },
+        {
+          "id": "ch04-l4",
+          "title": "Laboratorio: primer orden",
+          "durationMin": 20,
+          "summary": "Respuesta al escalón de τ·ẏ + y = K·u.",
+          "simulationId": "first-order"
+        }
+      ]
+    },
+    {
+      "id": "ch05-rotational",
+      "chapter": 5,
+      "title": "Sistemas mecánicos rotacionales",
+      "subtitle": "Capítulo 5",
+      "description": "Inercia, fricción angular, resortes torsionales, palancas y engranajes.",
+      "accent": "cyan",
+      "lessons": [
+        { "id": "ch05-l1", "title": "Variables y elementos rotacionales", "durationMin": 16, "summary": "J, b, k y torque." },
+        { "id": "ch05-l2", "title": "Palancas y engranajes", "durationMin": 14, "summary": "Interconexión rotacional." },
+        {
+          "id": "ch05-l3",
+          "title": "Lab: plano de fase",
+          "durationMin": 16,
+          "summary": "Trayectoria en el espacio de estados.",
+          "simulationId": "phase-portrait"
+        }
+      ]
+    },
+    {
+      "id": "ch06-electrical",
+      "chapter": 6,
+      "title": "Sistemas eléctricos",
+      "subtitle": "Capítulo 6",
+      "description": "RLC, Kirchhoff y analogía con el dominio mecánico.",
+      "accent": "violet",
+      "lessons": [
+        { "id": "ch06-l1", "title": "Elementos R, L, C", "durationMin": 16, "summary": "Leyes constitutivas y KVL/KCL." },
+        { "id": "ch06-l2", "title": "Circuito serie RLC", "durationMin": 14, "summary": "Ecuación en la carga q(t)." },
+        { "id": "ch06-l3", "title": "Tabla de analogías", "durationMin": 12, "summary": "Correspondencia mecánico–eléctrico." },
+        {
+          "id": "ch06-l4",
+          "title": "Laboratorio: analogías",
+          "durationMin": 25,
+          "summary": "Compara x(t) y q(t) con parámetros equivalentes.",
+          "simulationId": "mechanical-electrical-analogy"
+        }
+      ]
+    },
+    {
+      "id": "ch07-laplace",
+      "chapter": 7,
+      "title": "Transformada de Laplace",
+      "subtitle": "Capítulo 7",
+      "description": "Solución de modelos lineales en el dominio s.",
+      "accent": "cyan",
+      "lessons": [
+        { "id": "ch07-l1", "title": "Conceptos de Laplace", "durationMin": 14, "summary": "De la EDO a la algebra en s." },
+        { "id": "ch07-l2", "title": "Polos y modos", "durationMin": 12, "summary": "Interpretación en el plano complejo." },
+        { "id": "ch07-l3", "title": "Entrada escalón", "durationMin": 10, "summary": "U(s) = 1/s y respuesta." }
+      ]
+    },
+    {
+      "id": "ch08-transfer-analysis",
+      "chapter": 8,
+      "title": "Análisis con función de transferencia",
+      "subtitle": "Capítulo 8",
+      "description": "Bode, polos y respuesta en frecuencia.",
+      "accent": "violet",
+      "lessons": [
+        { "id": "ch08-l1", "title": "Función de transferencia", "durationMin": 14, "summary": "G(s) = Y(s)/U(s)." },
+        {
+          "id": "ch08-l2",
+          "title": "Laboratorio: diagrama de Bode",
+          "durationMin": 22,
+          "summary": "Magnitud y fase vs frecuencia.",
+          "simulationId": "bode-plot"
+        },
+        {
+          "id": "ch08-l3",
+          "title": "Laboratorio: plano s",
+          "durationMin": 20,
+          "summary": "Ubicación de polos según ζ y ωₙ.",
+          "simulationId": "pole-zero"
+        },
+        { "id": "ch08-l4", "title": "Integración de análisis", "durationMin": 12, "summary": "Tiempo, frecuencia y plano s." }
+      ]
+    },
+    {
+      "id": "ch09-nonlinear",
+      "chapter": 9,
+      "title": "Modelos lineales a partir de no lineales",
+      "subtitle": "Capítulo 9",
+      "description": "Linearización de elementos y sistemas.",
+      "accent": "cyan",
+      "lessons": [
+        { "id": "ch09-l1", "title": "Linearización de elementos", "durationMin": 14, "summary": "Punto de operación y tangente." },
+        { "id": "ch09-l2", "title": "Comparación de modelos", "durationMin": 12, "summary": "Validez del modelo lineal." },
+        { "id": "ch09-l3", "title": "Lab: linearización", "durationMin": 20, "summary": "y = a·x² vs tangente.", "simulationId": "linearization" }
+      ]
+    },
+    {
+      "id": "ch10-electromechanical",
+      "chapter": 10,
+      "title": "Sistemas electromecánicos",
+      "subtitle": "Capítulo 10",
+      "description": "Acoplamiento eléctrico-mecánico y motor DC.",
+      "accent": "violet",
+      "lessons": [
+        { "id": "ch10-l1", "title": "Acoplamiento", "durationMin": 12, "summary": "Campos magnéticos y transductores." },
+        { "id": "ch10-l2", "title": "Motor DC", "durationMin": 14, "summary": "Modelo en velocidad." },
+        { "id": "ch10-l3", "title": "Lab: motor DC", "durationMin": 22, "summary": "ω(t) ante V.", "simulationId": "motor-dc" }
+      ]
+    },
+    {
+      "id": "ch11-thermal",
+      "chapter": 11,
+      "title": "Sistemas térmicos",
+      "subtitle": "Capítulo 11",
+      "description": "Capacitancia y resistencia térmica.",
+      "accent": "cyan",
+      "lessons": [
+        { "id": "ch11-l1", "title": "Elementos térmicos", "durationMin": 12, "summary": "C y R térmicos." },
+        { "id": "ch11-l2", "title": "Lab: temperatura", "durationMin": 18, "summary": "Respuesta T(t).", "simulationId": "thermal" }
+      ]
+    },
+    {
+      "id": "ch12-fluid",
+      "chapter": 12,
+      "title": "Sistemas de fluidos",
+      "subtitle": "Capítulo 12",
+      "description": "Modelo de tanque hidráulico.",
+      "accent": "violet",
+      "lessons": [
+        { "id": "ch12-l1", "title": "Tanque hidráulico", "durationMin": 14, "summary": "Ecuación del nivel." },
+        { "id": "ch12-l2", "title": "Lab: nivel h(t)", "durationMin": 18, "summary": "Capacitancia y resistencia.", "simulationId": "fluid" }
+      ]
+    },
+    {
+      "id": "ch13-feedback",
+      "chapter": 13,
+      "title": "Realimentación",
+      "subtitle": "Capítulo 13",
+      "description": "Diagramas y función en lazo cerrado.",
+      "accent": "cyan",
+      "lessons": [
+        {
+          "id": "ch13-l1",
+          "title": "Lab: lazo cerrado",
+          "durationMin": 16,
+          "summary": "Diagrama de realimentación.",
+          "simulationId": "block-diagram"
+        },
+        { "id": "ch13-l2", "title": "Criterios de diseño", "durationMin": 12, "summary": "ζ y ωₙ." }
+      ]
+    },
+    {
+      "id": "ch14-root-locus",
+      "chapter": 14,
+      "title": "Lugar de raíces",
+      "subtitle": "Capítulo 14",
+      "description": "Polos vs ganancia K.",
+      "accent": "violet",
+      "lessons": [
+        { "id": "ch14-l1", "title": "Concepto de lugar de raíces", "durationMin": 14, "summary": "Trayectorias en el plano s." },
+        { "id": "ch14-l2", "title": "Lab: lugar de raíces", "durationMin": 20, "summary": "Varía K.", "simulationId": "root-locus" }
+      ]
+    },
+    {
+      "id": "ch15-control-design",
+      "chapter": 15,
+      "title": "Diseño de control",
+      "subtitle": "Capítulo 15",
+      "description": "Control proporcional y seguimiento.",
+      "accent": "cyan",
+      "lessons": [
+        { "id": "ch15-l1", "title": "Control P", "durationMin": 14, "summary": "u = Kp·e." },
+        { "id": "ch15-l2", "title": "Lab: control P", "durationMin": 22, "summary": "MSD en lazo cerrado.", "simulationId": "pid" }
+      ]
+    }
+  ]
+}

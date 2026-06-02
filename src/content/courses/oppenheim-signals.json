@@ -1,0 +1,359 @@
+{
+  "id": "oppenheim-signals",
+  "title": "Señales y Sistemas",
+  "subtitle": "Basado en Oppenheim, Willsky & Nawab — UAN Learn",
+  "author": "Oppenheim, Willsky & Nawab (2.ª ed.)",
+  "blocks": [
+    {
+      "id": "block-1",
+      "title": "Fundamentos de señales y sistemas",
+      "description": "Señales CT/DT, propiedades de sistemas y sistemas LTI.",
+      "moduleIds": ["sig-ch01", "sig-ch02"]
+    },
+    {
+      "id": "block-2",
+      "title": "Análisis de Fourier",
+      "description": "Series de Fourier, transformada CT y DT.",
+      "moduleIds": ["sig-ch03", "sig-ch04", "sig-ch05"]
+    },
+    {
+      "id": "block-3",
+      "title": "Caracterización y muestreo",
+      "description": "Bode, group delay, teorema de muestreo y procesamiento DT de CT.",
+      "moduleIds": ["sig-ch06", "sig-ch07"]
+    },
+    {
+      "id": "block-4",
+      "title": "Comunicaciones y transformadas",
+      "description": "Modulación, Laplace y transformada Z.",
+      "moduleIds": ["sig-ch08", "sig-ch09", "sig-ch10"]
+    },
+    {
+      "id": "block-5",
+      "title": "Realimentación",
+      "description": "Sistemas en lazo cerrado, lugar de raíces y Nyquist.",
+      "moduleIds": ["sig-ch11"]
+    }
+  ],
+  "modules": [
+    {
+      "id": "sig-ch01",
+      "chapter": 1,
+      "title": "Señales y sistemas",
+      "subtitle": "Capítulo 1",
+      "description": "Señales continuas y discretas, transformaciones, impulso y escalón, propiedades básicas.",
+      "accent": "cyan",
+      "lessons": [
+        {
+          "id": "sig-ch01-l1",
+          "title": "Señales CT y DT",
+          "durationMin": 14,
+          "summary": "Representación matemática, energía y potencia."
+        },
+        {
+          "id": "sig-ch01-l2",
+          "title": "Lab: formas de onda",
+          "durationMin": 18,
+          "summary": "Sinusoides, cuadrada y triangular.",
+          "simulationId": "signal-waveforms"
+        },
+        {
+          "id": "sig-ch01-l3",
+          "title": "Propiedades de sistemas",
+          "durationMin": 15,
+          "summary": "Memoria, causalidad, estabilidad, linealidad e invarianza temporal."
+        }
+      ]
+    },
+    {
+      "id": "sig-ch02",
+      "chapter": 2,
+      "title": "Sistemas LTI",
+      "subtitle": "Capítulo 2",
+      "description": "Convolución, ecuaciones diferenciales y de diferencias, diagramas de bloques.",
+      "accent": "violet",
+      "lessons": [
+        {
+          "id": "sig-ch02-l1",
+          "title": "Lab: convolución discreta",
+          "durationMin": 18,
+          "summary": "Suma de convolución y respuesta al impulso.",
+          "simulationId": "signal-convolution"
+        },
+        {
+          "id": "sig-ch02-l2",
+          "title": "Convolución continua",
+          "durationMin": 16,
+          "summary": "Integral de convolución y propiedades LTI."
+        },
+        {
+          "id": "sig-ch02-l3",
+          "title": "EDO y EED",
+          "durationMin": 14,
+          "summary": "Sistemas causales descritos por ecuaciones lineales."
+        }
+      ]
+    },
+    {
+      "id": "sig-ch03",
+      "chapter": 3,
+      "title": "Series de Fourier",
+      "subtitle": "Capítulo 3",
+      "description": "Representación periódica, filtros y respuesta de LTI a exponenciales.",
+      "accent": "cyan",
+      "lessons": [
+        {
+          "id": "sig-ch03-l1",
+          "title": "Lab: serie de Fourier",
+          "durationMin": 18,
+          "summary": "Armónicos de una onda cuadrada.",
+          "simulationId": "fourier-series"
+        },
+        {
+          "id": "sig-ch03-l2",
+          "title": "Series DT",
+          "durationMin": 16,
+          "summary": "Armónicos relacionados y propiedades."
+        },
+        {
+          "id": "sig-ch03-l3",
+          "title": "Filtrado",
+          "durationMin": 14,
+          "summary": "Filtros selectivos en frecuencia y ejemplos RC."
+        }
+      ]
+    },
+    {
+      "id": "sig-ch04",
+      "chapter": 4,
+      "title": "Transformada de Fourier CT",
+      "subtitle": "Capítulo 4",
+      "description": "FT para señales aperiódicas, propiedades y sistemas LTI.",
+      "accent": "violet",
+      "lessons": [
+        {
+          "id": "sig-ch04-l1",
+          "title": "Definición y pares básicos",
+          "durationMin": 16,
+          "summary": "Rect, delta, exponenciales y sinusoides."
+        },
+        {
+          "id": "sig-ch04-l2",
+          "title": "Convolución en frecuencia",
+          "durationMin": 14,
+          "summary": "Propiedad de convolución y filtrado."
+        },
+        {
+          "id": "sig-ch04-l3",
+          "title": "Multiplicación y modulación",
+          "durationMin": 12,
+          "summary": "Propiedad de multiplicación y aplicaciones."
+        }
+      ]
+    },
+    {
+      "id": "sig-ch05",
+      "chapter": 5,
+      "title": "Transformada de Fourier DT",
+      "subtitle": "Capítulo 5",
+      "description": "DTFT, periodicidad en frecuencia y dualidad.",
+      "accent": "cyan",
+      "lessons": [
+        {
+          "id": "sig-ch05-l1",
+          "title": "DTFT",
+          "durationMin": 16,
+          "summary": "Transformada para señales aperiódicas DT."
+        },
+        {
+          "id": "sig-ch05-l2",
+          "title": "Propiedades",
+          "durationMin": 14,
+          "summary": "Desplazamiento, diferencias y Parseval."
+        },
+        {
+          "id": "sig-ch05-l3",
+          "title": "Dualidad",
+          "durationMin": 12,
+          "summary": "Relaciones entre dominios CT y DT."
+        }
+      ]
+    },
+    {
+      "id": "sig-ch06",
+      "chapter": 6,
+      "title": "Caracterización tiempo–frecuencia",
+      "subtitle": "Capítulo 6",
+      "description": "Magnitud, fase, group delay y diagramas de Bode.",
+      "accent": "violet",
+      "lessons": [
+        {
+          "id": "sig-ch06-l1",
+          "title": "Magnitud y fase",
+          "durationMin": 14,
+          "summary": "Respuesta en frecuencia de sistemas LTI."
+        },
+        {
+          "id": "sig-ch06-l2",
+          "title": "Group delay y Bode",
+          "durationMin": 16,
+          "summary": "Retardo de grupo y trazado de Bode.",
+          "simulationId": "bode-plot"
+        },
+        {
+          "id": "sig-ch06-l3",
+          "title": "Sistemas de 1.er y 2.º orden",
+          "durationMin": 14,
+          "summary": "Filtros ideales vs no ideales."
+        }
+      ]
+    },
+    {
+      "id": "sig-ch07",
+      "chapter": 7,
+      "title": "Muestreo",
+      "subtitle": "Capítulo 7",
+      "description": "Teorema de muestreo, aliasing y procesamiento DT de señales CT.",
+      "accent": "cyan",
+      "lessons": [
+        {
+          "id": "sig-ch07-l1",
+          "title": "Teorema de muestreo",
+          "durationMin": 16,
+          "summary": "Muestreo ideal y reconstrucción."
+        },
+        {
+          "id": "sig-ch07-l2",
+          "title": "Lab: muestreo y aliasing",
+          "durationMin": 18,
+          "summary": "Submuestreo y reconstrucción.",
+          "simulationId": "sampling"
+        },
+        {
+          "id": "sig-ch07-l3",
+          "title": "Procesamiento DT de CT",
+          "durationMin": 14,
+          "summary": "Cadena C/D – filtro – D/C."
+        }
+      ]
+    },
+    {
+      "id": "sig-ch08",
+      "chapter": 8,
+      "title": "Sistemas de comunicación",
+      "subtitle": "Capítulo 8",
+      "description": "Modulación AM, FM y multiplexación.",
+      "accent": "violet",
+      "lessons": [
+        {
+          "id": "sig-ch08-l1",
+          "title": "Lab: modulación AM",
+          "durationMin": 18,
+          "summary": "Portadora, mensaje y señal AM.",
+          "simulationId": "am-modulation"
+        },
+        {
+          "id": "sig-ch08-l2",
+          "title": "FM y multiplexación",
+          "durationMin": 14,
+          "summary": "FM, FDM y TDM."
+        },
+        {
+          "id": "sig-ch08-l3",
+          "title": "PAM y digital",
+          "durationMin": 12,
+          "summary": "Modulación por pulsos y PCM."
+        }
+      ]
+    },
+    {
+      "id": "sig-ch09",
+      "chapter": 9,
+      "title": "Transformada de Laplace",
+      "subtitle": "Capítulo 9",
+      "description": "ROC, polos y ceros, análisis de sistemas CT.",
+      "accent": "cyan",
+      "lessons": [
+        {
+          "id": "sig-ch09-l1",
+          "title": "Laplace bilateral",
+          "durationMin": 16,
+          "summary": "Definición y región de convergencia."
+        },
+        {
+          "id": "sig-ch09-l2",
+          "title": "Plano s",
+          "durationMin": 14,
+          "summary": "Polos, ceros y evaluación geométrica.",
+          "simulationId": "pole-zero"
+        },
+        {
+          "id": "sig-ch09-l3",
+          "title": "Lab: diagramas de bloques",
+          "durationMin": 16,
+          "summary": "Editor de bloques en dominio s.",
+          "simulationId": "block-diagram"
+        }
+      ]
+    },
+    {
+      "id": "sig-ch10",
+      "chapter": 10,
+      "title": "Transformada Z",
+      "subtitle": "Capítulo 10",
+      "description": "ROC en el plano z y sistemas DT.",
+      "accent": "violet",
+      "lessons": [
+        {
+          "id": "sig-ch10-l1",
+          "title": "Transformada Z",
+          "durationMin": 16,
+          "summary": "Definición y pares comunes."
+        },
+        {
+          "id": "sig-ch10-l2",
+          "title": "Lab: polos y ceros",
+          "durationMin": 16,
+          "summary": "Plano s y estabilidad.",
+          "simulationId": "pole-zero"
+        },
+        {
+          "id": "sig-ch10-l3",
+          "title": "EED y bloques DT",
+          "durationMin": 14,
+          "summary": "Sistemas racionales en tiempo discreto."
+        }
+      ]
+    },
+    {
+      "id": "sig-ch11",
+      "chapter": 11,
+      "title": "Sistemas de realimentación",
+      "subtitle": "Capítulo 11",
+      "description": "Lazo cerrado, lugar de raíces y criterio de Nyquist.",
+      "accent": "cyan",
+      "lessons": [
+        {
+          "id": "sig-ch11-l1",
+          "title": "Realimentación",
+          "durationMin": 14,
+          "summary": "Aplicaciones y efectos de la retroalimentación."
+        },
+        {
+          "id": "sig-ch11-l2",
+          "title": "Lugar de raíces",
+          "durationMin": 16,
+          "summary": "Trazado del root locus.",
+          "simulationId": "root-locus"
+        },
+        {
+          "id": "sig-ch11-l3",
+          "title": "Lab: Nyquist",
+          "durationMin": 16,
+          "summary": "Contorno L(jω) y estabilidad.",
+          "simulationId": "nyquist"
+        }
+      ]
+    }
+  ]
+}
