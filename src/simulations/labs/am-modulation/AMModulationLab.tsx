@@ -11,7 +11,7 @@ export function AMModulationLab() {
   const [mu, setMu] = useState(0.8);
 
   const t = useMemo(() => linspace(0, 0.15, 600), []);
-  const { modulating, carrier, am } = useMemo(
+  const { modulating, am } = useMemo(
     () => amSignal(t, fc, fm, 1, 1, mu),
     [t, fc, fm, mu]
   );

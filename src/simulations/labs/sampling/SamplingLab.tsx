@@ -11,7 +11,7 @@ export function SamplingLab() {
 
   const t = useMemo(() => linspace(0, 1, 500), []);
   const continuous = useMemo(() => waveform('sin', t, fSignal, 1), [t, fSignal]);
-  const { tS, values, tRecon, recon } = useMemo(
+  const { tS, values, recon } = useMemo(
     () => sampleContinuous(t, continuous, fSample),
     [t, continuous, fSample]
   );
